@@ -1,0 +1,4246 @@
+{
+ "format": "sabry-receiver-remote-library",
+ "version": 1,
+ "source": "Remote code values (.set files) supplied by the user, used inside DVB receiver software",
+ "notes": [
+  "Each record in the original file is 4 bytes: [key][0x00][command][inverted command].",
+  "command + inverted command is the NEC command pair. The NEC address is not stored in these files; 0x00 is the candidate.",
+  "Keys 0x30-0x39 are the digit keys 0-9. Other key codes are internal ids whose physical button names are not in the file.",
+  "Sets are deduplicated; each lists the files it came from."
+ ],
+ "set_count": 26,
+ "sets": [
+  {
+   "id": 1,
+   "label": "قيم ريموت GOTO",
+   "files": [
+    "قيم ريموت GOTO",
+    "قيم ريموت TIMER+GOTO",
+    "قيم ريموت بدون صف +GOTO.set"
+   ],
+   "button_count": 32,
+   "buttons": [
+    {
+     "key": 48,
+     "cmd": 127,
+     "cmd_inv": 128
+    },
+    {
+     "key": 49,
+     "cmd": 191,
+     "cmd_inv": 64
+    },
+    {
+     "key": 50,
+     "cmd": 63,
+     "cmd_inv": 192
+    },
+    {
+     "key": 51,
+     "cmd": 223,
+     "cmd_inv": 32
+    },
+    {
+     "key": 52,
+     "cmd": 95,
+     "cmd_inv": 160
+    },
+    {
+     "key": 53,
+     "cmd": 159,
+     "cmd_inv": 96
+    },
+    {
+     "key": 54,
+     "cmd": 31,
+     "cmd_inv": 224
+    },
+    {
+     "key": 55,
+     "cmd": 239,
+     "cmd_inv": 16
+    },
+    {
+     "key": 56,
+     "cmd": 111,
+     "cmd_inv": 144
+    },
+    {
+     "key": 57,
+     "cmd": 247,
+     "cmd_inv": 8
+    },
+    {
+     "key": 10,
+     "cmd": 119,
+     "cmd_inv": 136
+    },
+    {
+     "key": 11,
+     "cmd": 47,
+     "cmd_inv": 208
+    },
+    {
+     "key": 12,
+     "cmd": 143,
+     "cmd_inv": 112
+    },
+    {
+     "key": 13,
+     "cmd": 253,
+     "cmd_inv": 2
+    },
+    {
+     "key": 14,
+     "cmd": 79,
+     "cmd_inv": 176
+    },
+    {
+     "key": 15,
+     "cmd": 125,
+     "cmd_inv": 130
+    },
+    {
+     "key": 16,
+     "cmd": 175,
+     "cmd_inv": 80
+    },
+    {
+     "key": 18,
+     "cmd": 15,
+     "cmd_inv": 240
+    },
+    {
+     "key": 17,
+     "cmd": 189,
+     "cmd_inv": 66
+    },
+    {
+     "key": 19,
+     "cmd": 37,
+     "cmd_inv": 218
+    },
+    {
+     "key": 20,
+     "cmd": 207,
+     "cmd_inv": 48
+    },
+    {
+     "key": 21,
+     "cmd": 53,
+     "cmd_inv": 202
+    },
+    {
+     "key": 23,
+     "cmd": 69,
+     "cmd_inv": 186
+    },
+    {
+     "key": 25,
+     "cmd": 55,
+     "cmd_inv": 200
+    },
+    {
+     "key": 26,
+     "cmd": 71,
+     "cmd_inv": 184
+    },
+    {
+     "key": 27,
+     "cmd": 87,
+     "cmd_inv": 168
+    },
+    {
+     "key": 31,
+     "cmd": 199,
+     "cmd_inv": 56
+    },
+    {
+     "key": 32,
+     "cmd": 135,
+     "cmd_inv": 120
+    },
+    {
+     "key": 33,
+     "cmd": 7,
+     "cmd_inv": 248
+    },
+    {
+     "key": 34,
+     "cmd": 93,
+     "cmd_inv": 162
+    },
+    {
+     "key": 35,
+     "cmd": 167,
+     "cmd_inv": 88
+    },
+    {
+     "key": 41,
+     "cmd": 167,
+     "cmd_inv": 88
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "label": "قيم ريموت TIMER",
+   "files": [
+    "قيم ريموت TIMER",
+    "قيم ريموت TIMER+GOTO",
+    "قيم ريموت dream+timer",
+    "قيم ريموت بدون صف +TIMER.set"
+   ],
+   "button_count": 32,
+   "buttons": [
+    {
+     "key": 48,
+     "cmd": 213,
+     "cmd_inv": 42
+    },
+    {
+     "key": 49,
+     "cmd": 151,
+     "cmd_inv": 104
+    },
+    {
+     "key": 50,
+     "cmd": 87,
+     "cmd_inv": 168
+    },
+    {
+     "key": 51,
+     "cmd": 245,
+     "cmd_inv": 10
+    },
+    {
+     "key": 52,
+     "cmd": 183,
+     "cmd_inv": 72
+    },
+    {
+     "key": 53,
+     "cmd": 119,
+     "cmd_inv": 136
+    },
+    {
+     "key": 54,
+     "cmd": 205,
+     "cmd_inv": 50
+    },
+    {
+     "key": 55,
+     "cmd": 143,
+     "cmd_inv": 112
+    },
+    {
+     "key": 56,
+     "cmd": 79,
+     "cmd_inv": 176
+    },
+    {
+     "key": 57,
+     "cmd": 29,
+     "cmd_inv": 226
+    },
+    {
+     "key": 10,
+     "cmd": 31,
+     "cmd_inv": 224
+    },
+    {
+     "key": 11,
+     "cmd": 167,
+     "cmd_inv": 88
+    },
+    {
+     "key": 12,
+     "cmd": 237,
+     "cmd_inv": 18
+    },
+    {
+     "key": 13,
+     "cmd": 231,
+     "cmd_inv": 24
+    },
+    {
+     "key": 14,
+     "cmd": 159,
+     "cmd_inv": 96
+    },
+    {
+     "key": 15,
+     "cmd": 23,
+     "cmd_inv": 232
+    },
+    {
+     "key": 16,
+     "cmd": 199,
+     "cmd_inv": 56
+    },
+    {
+     "key": 18,
+     "cmd": 239,
+     "cmd_inv": 16
+    },
+    {
+     "key": 17,
+     "cmd": 175,
+     "cmd_inv": 80
+    },
+    {
+     "key": 19,
+     "cmd": 5,
+     "cmd_inv": 250
+    },
+    {
+     "key": 20,
+     "cmd": 63,
+     "cmd_inv": 192
+    },
+    {
+     "key": 21,
+     "cmd": 127,
+     "cmd_inv": 128
+    },
+    {
+     "key": 23,
+     "cmd": 189,
+     "cmd_inv": 66
+    },
+    {
+     "key": 25,
+     "cmd": 165,
+     "cmd_inv": 90
+    },
+    {
+     "key": 26,
+     "cmd": 247,
+     "cmd_inv": 8
+    },
+    {
+     "key": 27,
+     "cmd": 45,
+     "cmd_inv": 210
+    },
+    {
+     "key": 31,
+     "cmd": 13,
+     "cmd_inv": 242
+    },
+    {
+     "key": 32,
+     "cmd": 111,
+     "cmd_inv": 144
+    },
+    {
+     "key": 33,
+     "cmd": 95,
+     "cmd_inv": 160
+    },
+    {
+     "key": 34,
+     "cmd": 125,
+     "cmd_inv": 130
+    },
+    {
+     "key": 35,
+     "cmd": 109,
+     "cmd_inv": 146
+    },
+    {
+     "key": 41,
+     "cmd": 109,
+     "cmd_inv": 146
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "label": "sanyo gold .set",
+   "files": [
+    "sanyo gold .set",
+    "starcom c1",
+    "قيم ريموت dream+timer",
+    "قيم ريموت صف واحد +LM"
+   ],
+   "button_count": 32,
+   "buttons": [
+    {
+     "key": 48,
+     "cmd": 111,
+     "cmd_inv": 144
+    },
+    {
+     "key": 49,
+     "cmd": 71,
+     "cmd_inv": 184
+    },
+    {
+     "key": 50,
+     "cmd": 7,
+     "cmd_inv": 248
+    },
+    {
+     "key": 51,
+     "cmd": 79,
+     "cmd_inv": 176
+    },
+    {
+     "key": 52,
+     "cmd": 103,
+     "cmd_inv": 152
+    },
+    {
+     "key": 53,
+     "cmd": 39,
+     "cmd_inv": 216
+    },
+    {
+     "key": 54,
+     "cmd": 119,
+     "cmd_inv": 136
+    },
+    {
+     "key": 55,
+     "cmd": 87,
+     "cmd_inv": 168
+    },
+    {
+     "key": 56,
+     "cmd": 23,
+     "cmd_inv": 232
+    },
+    {
+     "key": 57,
+     "cmd": 143,
+     "cmd_inv": 112
+    },
+    {
+     "key": 10,
+     "cmd": 167,
+     "cmd_inv": 88
+    },
+    {
+     "key": 11,
+     "cmd": 63,
+     "cmd_inv": 192
+    },
+    {
+     "key": 12,
+     "cmd": 191,
+     "cmd_inv": 64
+    },
+    {
+     "key": 13,
+     "cmd": 53,
+     "cmd_inv": 202
+    },
+    {
+     "key": 14,
+     "cmd": 31,
+     "cmd_inv": 224
+    },
+    {
+     "key": 15,
+     "cmd": 231,
+     "cmd_inv": 24
+    },
+    {
+     "key": 16,
+     "cmd": 199,
+     "cmd_inv": 56
+    },
+    {
+     "key": 18,
+     "cmd": 215,
+     "cmd_inv": 40
+    },
+    {
+     "key": 17,
+     "cmd": 151,
+     "cmd_inv": 104
+    },
+    {
+     "key": 19,
+     "cmd": 223,
+     "cmd_inv": 32
+    },
+    {
+     "key": 20,
+     "cmd": 37,
+     "cmd_inv": 218
+    },
+    {
+     "key": 21,
+     "cmd": 95,
+     "cmd_inv": 160
+    },
+    {
+     "key": 23,
+     "cmd": 21,
+     "cmd_inv": 234
+    },
+    {
+     "key": 25,
+     "cmd": 45,
+     "cmd_inv": 210
+    },
+    {
+     "key": 26,
+     "cmd": 221,
+     "cmd_inv": 34
+    },
+    {
+     "key": 27,
+     "cmd": 207,
+     "cmd_inv": 48
+    },
+    {
+     "key": 31,
+     "cmd": 239,
+     "cmd_inv": 16
+    },
+    {
+     "key": 32,
+     "cmd": 61,
+     "cmd_inv": 194
+    },
+    {
+     "key": 33,
+     "cmd": 15,
+     "cmd_inv": 240
+    },
+    {
+     "key": 34,
+     "cmd": 13,
+     "cmd_inv": 242
+    },
+    {
+     "key": 35,
+     "cmd": 255,
+     "cmd_inv": 0
+    },
+    {
+     "key": 41,
+     "cmd": 255,
+     "cmd_inv": 0
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "label": "Rony1000 v2.set",
+   "files": [
+    "Rony1000 v2.set",
+    "Rony1000.set",
+    "StarSat sr-b10.set",
+    "star sat  sr f1.set",
+    "starsat m5.set",
+    "تايجر888.set",
+    "تايجر999=888.set",
+    "رونى 1000.set",
+    "ستار سات سى 1.set",
+    "شبرال.set",
+    "فانتوم 888.set",
+    "ملف ريموت صف واحد العادى.set"
+   ],
+   "button_count": 31,
+   "buttons": [
+    {
+     "key": 48,
+     "cmd": 111,
+     "cmd_inv": 144
+    },
+    {
+     "key": 49,
+     "cmd": 71,
+     "cmd_inv": 184
+    },
+    {
+     "key": 50,
+     "cmd": 7,
+     "cmd_inv": 248
+    },
+    {
+     "key": 51,
+     "cmd": 79,
+     "cmd_inv": 176
+    },
+    {
+     "key": 52,
+     "cmd": 103,
+     "cmd_inv": 152
+    },
+    {
+     "key": 53,
+     "cmd": 39,
+     "cmd_inv": 216
+    },
+    {
+     "key": 54,
+     "cmd": 119,
+     "cmd_inv": 136
+    },
+    {
+     "key": 55,
+     "cmd": 87,
+     "cmd_inv": 168
+    },
+    {
+     "key": 56,
+     "cmd": 23,
+     "cmd_inv": 232
+    },
+    {
+     "key": 57,
+     "cmd": 143,
+     "cmd_inv": 112
+    },
+    {
+     "key": 10,
+     "cmd": 167,
+     "cmd_inv": 88
+    },
+    {
+     "key": 11,
+     "cmd": 63,
+     "cmd_inv": 192
+    },
+    {
+     "key": 12,
+     "cmd": 191,
+     "cmd_inv": 64
+    },
+    {
+     "key": 13,
+     "cmd": 53,
+     "cmd_inv": 202
+    },
+    {
+     "key": 14,
+     "cmd": 31,
+     "cmd_inv": 224
+    },
+    {
+     "key": 15,
+     "cmd": 231,
+     "cmd_inv": 24
+    },
+    {
+     "key": 16,
+     "cmd": 199,
+     "cmd_inv": 56
+    },
+    {
+     "key": 18,
+     "cmd": 215,
+     "cmd_inv": 40
+    },
+    {
+     "key": 17,
+     "cmd": 151,
+     "cmd_inv": 104
+    },
+    {
+     "key": 19,
+     "cmd": 223,
+     "cmd_inv": 32
+    },
+    {
+     "key": 20,
+     "cmd": 37,
+     "cmd_inv": 218
+    },
+    {
+     "key": 21,
+     "cmd": 95,
+     "cmd_inv": 160
+    },
+    {
+     "key": 23,
+     "cmd": 21,
+     "cmd_inv": 234
+    },
+    {
+     "key": 25,
+     "cmd": 45,
+     "cmd_inv": 210
+    },
+    {
+     "key": 26,
+     "cmd": 221,
+     "cmd_inv": 34
+    },
+    {
+     "key": 27,
+     "cmd": 207,
+     "cmd_inv": 48
+    },
+    {
+     "key": 31,
+     "cmd": 239,
+     "cmd_inv": 16
+    },
+    {
+     "key": 32,
+     "cmd": 61,
+     "cmd_inv": 194
+    },
+    {
+     "key": 33,
+     "cmd": 15,
+     "cmd_inv": 240
+    },
+    {
+     "key": 34,
+     "cmd": 13,
+     "cmd_inv": 242
+    },
+    {
+     "key": 35,
+     "cmd": 255,
+     "cmd_inv": 0
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "label": "vega 111-222.set",
+   "files": [
+    "vega 111-222.set",
+    "برفيكس6600iدالىستار9400 9300.set",
+    "بريفكس 6600 اى.set",
+    "فيجا 222 احمر.set",
+    "هيونداى 777 صينى.set"
+   ],
+   "button_count": 29,
+   "buttons": [
+    {
+     "key": 48,
+     "cmd": 23,
+     "cmd_inv": 232
+    },
+    {
+     "key": 49,
+     "cmd": 151,
+     "cmd_inv": 104
+    },
+    {
+     "key": 50,
+     "cmd": 87,
+     "cmd_inv": 168
+    },
+    {
+     "key": 51,
+     "cmd": 215,
+     "cmd_inv": 40
+    },
+    {
+     "key": 52,
+     "cmd": 55,
+     "cmd_inv": 200
+    },
+    {
+     "key": 53,
+     "cmd": 183,
+     "cmd_inv": 72
+    },
+    {
+     "key": 54,
+     "cmd": 119,
+     "cmd_inv": 136
+    },
+    {
+     "key": 55,
+     "cmd": 247,
+     "cmd_inv": 8
+    },
+    {
+     "key": 56,
+     "cmd": 15,
+     "cmd_inv": 240
+    },
+    {
+     "key": 57,
+     "cmd": 31,
+     "cmd_inv": 224
+    },
+    {
+     "key": 10,
+     "cmd": 95,
+     "cmd_inv": 160
+    },
+    {
+     "key": 11,
+     "cmd": 191,
+     "cmd_inv": 64
+    },
+    {
+     "key": 12,
+     "cmd": 175,
+     "cmd_inv": 80
+    },
+    {
+     "key": 13,
+     "cmd": 239,
+     "cmd_inv": 16
+    },
+    {
+     "key": 14,
+     "cmd": 159,
+     "cmd_inv": 96
+    },
+    {
+     "key": 15,
+     "cmd": 255,
+     "cmd_inv": 0
+    },
+    {
+     "key": 16,
+     "cmd": 231,
+     "cmd_inv": 24
+    },
+    {
+     "key": 18,
+     "cmd": 39,
+     "cmd_inv": 216
+    },
+    {
+     "key": 17,
+     "cmd": 223,
+     "cmd_inv": 32
+    },
+    {
+     "key": 19,
+     "cmd": 207,
+     "cmd_inv": 48
+    },
+    {
+     "key": 20,
+     "cmd": 63,
+     "cmd_inv": 192
+    },
+    {
+     "key": 21,
+     "cmd": 127,
+     "cmd_inv": 128
+    },
+    {
+     "key": 23,
+     "cmd": 79,
+     "cmd_inv": 176
+    },
+    {
+     "key": 24,
+     "cmd": 71,
+     "cmd_inv": 184
+    },
+    {
+     "key": 25,
+     "cmd": 103,
+     "cmd_inv": 152
+    },
+    {
+     "key": 26,
+     "cmd": 167,
+     "cmd_inv": 88
+    },
+    {
+     "key": 27,
+     "cmd": 7,
+     "cmd_inv": 248
+    },
+    {
+     "key": 33,
+     "cmd": 47,
+     "cmd_inv": 208
+    },
+    {
+     "key": 34,
+     "cmd": 135,
+     "cmd_inv": 120
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "label": "دالى ستار 9300.set",
+   "files": [
+    "دالى ستار 9300.set",
+    "دالى ستار 9400.set",
+    "فيجا 666- 555.set",
+    "فيجا555-666.set",
+    "كينج سات 9800i (مكتوبة على الجهاز باللون الأسود).set",
+    "هيروشيما ف4 صينى دفعة اولى.set"
+   ],
+   "button_count": 22,
+   "buttons": [
+    {
+     "key": 48,
+     "cmd": 23,
+     "cmd_inv": 232
+    },
+    {
+     "key": 49,
+     "cmd": 151,
+     "cmd_inv": 104
+    },
+    {
+     "key": 50,
+     "cmd": 87,
+     "cmd_inv": 168
+    },
+    {
+     "key": 51,
+     "cmd": 215,
+     "cmd_inv": 40
+    },
+    {
+     "key": 52,
+     "cmd": 55,
+     "cmd_inv": 200
+    },
+    {
+     "key": 53,
+     "cmd": 183,
+     "cmd_inv": 72
+    },
+    {
+     "key": 54,
+     "cmd": 119,
+     "cmd_inv": 136
+    },
+    {
+     "key": 55,
+     "cmd": 247,
+     "cmd_inv": 8
+    },
+    {
+     "key": 56,
+     "cmd": 15,
+     "cmd_inv": 240
+    },
+    {
+     "key": 57,
+     "cmd": 31,
+     "cmd_inv": 224
+    },
+    {
+     "key": 10,
+     "cmd": 95,
+     "cmd_inv": 160
+    },
+    {
+     "key": 11,
+     "cmd": 191,
+     "cmd_inv": 64
+    },
+    {
+     "key": 12,
+     "cmd": 175,
+     "cmd_inv": 80
+    },
+    {
+     "key": 13,
+     "cmd": 239,
+     "cmd_inv": 16
+    },
+    {
+     "key": 14,
+     "cmd": 159,
+     "cmd_inv": 96
+    },
+    {
+     "key": 15,
+     "cmd": 255,
+     "cmd_inv": 0
+    },
+    {
+     "key": 16,
+     "cmd": 231,
+     "cmd_inv": 24
+    },
+    {
+     "key": 18,
+     "cmd": 39,
+     "cmd_inv": 216
+    },
+    {
+     "key": 17,
+     "cmd": 223,
+     "cmd_inv": 32
+    },
+    {
+     "key": 19,
+     "cmd": 207,
+     "cmd_inv": 48
+    },
+    {
+     "key": 20,
+     "cmd": 63,
+     "cmd_inv": 192
+    },
+    {
+     "key": 21,
+     "cmd": 127,
+     "cmd_inv": 128
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "label": "Humax-888-999.set",
+   "files": [
+    "Humax-888-999.set",
+    "comix 777.set",
+    "criateve lw111  222.set",
+    "dream 2100.set",
+    "dream555-666-777.set",
+    "matrix 999.set",
+    "rotana star sf100.set",
+    "star sat sr f`1 c10 b10.set",
+    "super gold t9900.set",
+    "بلوستار 555.set",
+    "ترومان 250 وبى 11.set",
+    "ترومان TM-B1+,B11+.set",
+    "جاك سات a1.set",
+    "ستارسات 1800.set",
+    "شبرال 888.set",
+    "كوميكس777.set",
+    "للجوكر1010.set",
+    "ماتركس 333.set",
+    "ماتريكس 999 القديم.set",
+    "ماتريكس999.set",
+    "هوماكس 5100.set"
+   ],
+   "button_count": 31,
+   "buttons": [
+    {
+     "key": 48,
+     "cmd": 111,
+     "cmd_inv": 144
+    },
+    {
+     "key": 49,
+     "cmd": 71,
+     "cmd_inv": 184
+    },
+    {
+     "key": 50,
+     "cmd": 7,
+     "cmd_inv": 248
+    },
+    {
+     "key": 51,
+     "cmd": 79,
+     "cmd_inv": 176
+    },
+    {
+     "key": 52,
+     "cmd": 103,
+     "cmd_inv": 152
+    },
+    {
+     "key": 53,
+     "cmd": 39,
+     "cmd_inv": 216
+    },
+    {
+     "key": 54,
+     "cmd": 119,
+     "cmd_inv": 136
+    },
+    {
+     "key": 55,
+     "cmd": 87,
+     "cmd_inv": 168
+    },
+    {
+     "key": 56,
+     "cmd": 23,
+     "cmd_inv": 232
+    },
+    {
+     "key": 57,
+     "cmd": 143,
+     "cmd_inv": 112
+    },
+    {
+     "key": 10,
+     "cmd": 167,
+     "cmd_inv": 88
+    },
+    {
+     "key": 11,
+     "cmd": 63,
+     "cmd_inv": 192
+    },
+    {
+     "key": 12,
+     "cmd": 191,
+     "cmd_inv": 64
+    },
+    {
+     "key": 13,
+     "cmd": 53,
+     "cmd_inv": 202
+    },
+    {
+     "key": 14,
+     "cmd": 31,
+     "cmd_inv": 224
+    },
+    {
+     "key": 15,
+     "cmd": 231,
+     "cmd_inv": 24
+    },
+    {
+     "key": 16,
+     "cmd": 199,
+     "cmd_inv": 56
+    },
+    {
+     "key": 18,
+     "cmd": 215,
+     "cmd_inv": 40
+    },
+    {
+     "key": 17,
+     "cmd": 151,
+     "cmd_inv": 104
+    },
+    {
+     "key": 19,
+     "cmd": 223,
+     "cmd_inv": 32
+    },
+    {
+     "key": 20,
+     "cmd": 37,
+     "cmd_inv": 218
+    },
+    {
+     "key": 21,
+     "cmd": 95,
+     "cmd_inv": 160
+    },
+    {
+     "key": 23,
+     "cmd": 13,
+     "cmd_inv": 242
+    },
+    {
+     "key": 24,
+     "cmd": 21,
+     "cmd_inv": 234
+    },
+    {
+     "key": 25,
+     "cmd": 45,
+     "cmd_inv": 210
+    },
+    {
+     "key": 26,
+     "cmd": 221,
+     "cmd_inv": 34
+    },
+    {
+     "key": 27,
+     "cmd": 207,
+     "cmd_inv": 48
+    },
+    {
+     "key": 31,
+     "cmd": 239,
+     "cmd_inv": 16
+    },
+    {
+     "key": 32,
+     "cmd": 61,
+     "cmd_inv": 194
+    },
+    {
+     "key": 33,
+     "cmd": 15,
+     "cmd_inv": 240
+    },
+    {
+     "key": 34,
+     "cmd": 255,
+     "cmd_inv": 0
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "label": "super sat.set",
+   "files": [
+    "super sat.set",
+    "جاك 333 الترا.set",
+    "جاك333 القديم.set",
+    "سيتزن 222 القديم.set",
+    "منى كوبر9090.set"
+   ],
+   "button_count": 31,
+   "buttons": [
+    {
+     "key": 48,
+     "cmd": 111,
+     "cmd_inv": 144
+    },
+    {
+     "key": 49,
+     "cmd": 71,
+     "cmd_inv": 184
+    },
+    {
+     "key": 50,
+     "cmd": 7,
+     "cmd_inv": 248
+    },
+    {
+     "key": 51,
+     "cmd": 79,
+     "cmd_inv": 176
+    },
+    {
+     "key": 52,
+     "cmd": 103,
+     "cmd_inv": 152
+    },
+    {
+     "key": 53,
+     "cmd": 39,
+     "cmd_inv": 216
+    },
+    {
+     "key": 54,
+     "cmd": 119,
+     "cmd_inv": 136
+    },
+    {
+     "key": 55,
+     "cmd": 87,
+     "cmd_inv": 168
+    },
+    {
+     "key": 56,
+     "cmd": 23,
+     "cmd_inv": 232
+    },
+    {
+     "key": 57,
+     "cmd": 143,
+     "cmd_inv": 112
+    },
+    {
+     "key": 10,
+     "cmd": 167,
+     "cmd_inv": 88
+    },
+    {
+     "key": 11,
+     "cmd": 63,
+     "cmd_inv": 192
+    },
+    {
+     "key": 12,
+     "cmd": 191,
+     "cmd_inv": 64
+    },
+    {
+     "key": 13,
+     "cmd": 53,
+     "cmd_inv": 202
+    },
+    {
+     "key": 14,
+     "cmd": 31,
+     "cmd_inv": 224
+    },
+    {
+     "key": 15,
+     "cmd": 231,
+     "cmd_inv": 24
+    },
+    {
+     "key": 16,
+     "cmd": 199,
+     "cmd_inv": 56
+    },
+    {
+     "key": 18,
+     "cmd": 215,
+     "cmd_inv": 40
+    },
+    {
+     "key": 17,
+     "cmd": 223,
+     "cmd_inv": 32
+    },
+    {
+     "key": 19,
+     "cmd": 247,
+     "cmd_inv": 8
+    },
+    {
+     "key": 20,
+     "cmd": 13,
+     "cmd_inv": 242
+    },
+    {
+     "key": 21,
+     "cmd": 21,
+     "cmd_inv": 234
+    },
+    {
+     "key": 23,
+     "cmd": 55,
+     "cmd_inv": 200
+    },
+    {
+     "key": 24,
+     "cmd": 255,
+     "cmd_inv": 0
+    },
+    {
+     "key": 25,
+     "cmd": 127,
+     "cmd_inv": 128
+    },
+    {
+     "key": 26,
+     "cmd": 151,
+     "cmd_inv": 104
+    },
+    {
+     "key": 27,
+     "cmd": 159,
+     "cmd_inv": 96
+    },
+    {
+     "key": 41,
+     "cmd": 47,
+     "cmd_inv": 208
+    },
+    {
+     "key": 42,
+     "cmd": 37,
+     "cmd_inv": 218
+    },
+    {
+     "key": 44,
+     "cmd": 95,
+     "cmd_inv": 160
+    },
+    {
+     "key": 65,
+     "cmd": 45,
+     "cmd_inv": 210
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "label": "Humax 777.set",
+   "files": [
+    "Humax 777.set"
+   ],
+   "button_count": 32,
+   "buttons": [
+    {
+     "key": 48,
+     "cmd": 87,
+     "cmd_inv": 168
+    },
+    {
+     "key": 49,
+     "cmd": 151,
+     "cmd_inv": 104
+    },
+    {
+     "key": 50,
+     "cmd": 23,
+     "cmd_inv": 232
+    },
+    {
+     "key": 51,
+     "cmd": 133,
+     "cmd_inv": 122
+    },
+    {
+     "key": 52,
+     "cmd": 79,
+     "cmd_inv": 176
+    },
+    {
+     "key": 53,
+     "cmd": 119,
+     "cmd_inv": 136
+    },
+    {
+     "key": 54,
+     "cmd": 111,
+     "cmd_inv": 144
+    },
+    {
+     "key": 55,
+     "cmd": 159,
+     "cmd_inv": 96
+    },
+    {
+     "key": 56,
+     "cmd": 85,
+     "cmd_inv": 170
+    },
+    {
+     "key": 57,
+     "cmd": 207,
+     "cmd_inv": 48
+    },
+    {
+     "key": 10,
+     "cmd": 95,
+     "cmd_inv": 160
+    },
+    {
+     "key": 11,
+     "cmd": 191,
+     "cmd_inv": 64
+    },
+    {
+     "key": 12,
+     "cmd": 127,
+     "cmd_inv": 128
+    },
+    {
+     "key": 13,
+     "cmd": 109,
+     "cmd_inv": 146
+    },
+    {
+     "key": 14,
+     "cmd": 223,
+     "cmd_inv": 32
+    },
+    {
+     "key": 15,
+     "cmd": 5,
+     "cmd_inv": 250
+    },
+    {
+     "key": 16,
+     "cmd": 183,
+     "cmd_inv": 72
+    },
+    {
+     "key": 18,
+     "cmd": 39,
+     "cmd_inv": 216
+    },
+    {
+     "key": 17,
+     "cmd": 135,
+     "cmd_inv": 120
+    },
+    {
+     "key": 19,
+     "cmd": 199,
+     "cmd_inv": 56
+    },
+    {
+     "key": 20,
+     "cmd": 61,
+     "cmd_inv": 194
+    },
+    {
+     "key": 21,
+     "cmd": 237,
+     "cmd_inv": 18
+    },
+    {
+     "key": 22,
+     "cmd": 21,
+     "cmd_inv": 234
+    },
+    {
+     "key": 23,
+     "cmd": 15,
+     "cmd_inv": 240
+    },
+    {
+     "key": 24,
+     "cmd": 231,
+     "cmd_inv": 24
+    },
+    {
+     "key": 25,
+     "cmd": 189,
+     "cmd_inv": 66
+    },
+    {
+     "key": 26,
+     "cmd": 93,
+     "cmd_inv": 162
+    },
+    {
+     "key": 27,
+     "cmd": 71,
+     "cmd_inv": 184
+    },
+    {
+     "key": 28,
+     "cmd": 55,
+     "cmd_inv": 200
+    },
+    {
+     "key": 33,
+     "cmd": 13,
+     "cmd_inv": 242
+    },
+    {
+     "key": 34,
+     "cmd": 205,
+     "cmd_inv": 50
+    },
+    {
+     "key": 39,
+     "cmd": 205,
+     "cmd_inv": 50
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "label": "Humax 777.set",
+   "files": [
+    "Humax 777.set"
+   ],
+   "button_count": 35,
+   "buttons": [
+    {
+     "key": 48,
+     "cmd": 119,
+     "cmd_inv": 136
+    },
+    {
+     "key": 49,
+     "cmd": 183,
+     "cmd_inv": 72
+    },
+    {
+     "key": 50,
+     "cmd": 55,
+     "cmd_inv": 200
+    },
+    {
+     "key": 51,
+     "cmd": 215,
+     "cmd_inv": 40
+    },
+    {
+     "key": 52,
+     "cmd": 87,
+     "cmd_inv": 168
+    },
+    {
+     "key": 53,
+     "cmd": 151,
+     "cmd_inv": 104
+    },
+    {
+     "key": 54,
+     "cmd": 23,
+     "cmd_inv": 232
+    },
+    {
+     "key": 55,
+     "cmd": 231,
+     "cmd_inv": 24
+    },
+    {
+     "key": 56,
+     "cmd": 103,
+     "cmd_inv": 152
+    },
+    {
+     "key": 57,
+     "cmd": 63,
+     "cmd_inv": 192
+    },
+    {
+     "key": 10,
+     "cmd": 191,
+     "cmd_inv": 64
+    },
+    {
+     "key": 11,
+     "cmd": 255,
+     "cmd_inv": 0
+    },
+    {
+     "key": 12,
+     "cmd": 127,
+     "cmd_inv": 128
+    },
+    {
+     "key": 13,
+     "cmd": 253,
+     "cmd_inv": 2
+    },
+    {
+     "key": 14,
+     "cmd": 7,
+     "cmd_inv": 248
+    },
+    {
+     "key": 15,
+     "cmd": 207,
+     "cmd_inv": 48
+    },
+    {
+     "key": 16,
+     "cmd": 79,
+     "cmd_inv": 176
+    },
+    {
+     "key": 18,
+     "cmd": 175,
+     "cmd_inv": 80
+    },
+    {
+     "key": 17,
+     "cmd": 143,
+     "cmd_inv": 112
+    },
+    {
+     "key": 19,
+     "cmd": 93,
+     "cmd_inv": 162
+    },
+    {
+     "key": 20,
+     "cmd": 205,
+     "cmd_inv": 50
+    },
+    {
+     "key": 21,
+     "cmd": 167,
+     "cmd_inv": 88
+    },
+    {
+     "key": 22,
+     "cmd": 254,
+     "cmd_inv": 1
+    },
+    {
+     "key": 23,
+     "cmd": 223,
+     "cmd_inv": 32
+    },
+    {
+     "key": 24,
+     "cmd": 95,
+     "cmd_inv": 160
+    },
+    {
+     "key": 25,
+     "cmd": 15,
+     "cmd_inv": 240
+    },
+    {
+     "key": 26,
+     "cmd": 199,
+     "cmd_inv": 56
+    },
+    {
+     "key": 27,
+     "cmd": 125,
+     "cmd_inv": 130
+    },
+    {
+     "key": 29,
+     "cmd": 47,
+     "cmd_inv": 208
+    },
+    {
+     "key": 30,
+     "cmd": 135,
+     "cmd_inv": 120
+    },
+    {
+     "key": 31,
+     "cmd": 39,
+     "cmd_inv": 216
+    },
+    {
+     "key": 32,
+     "cmd": 141,
+     "cmd_inv": 114
+    },
+    {
+     "key": 33,
+     "cmd": 159,
+     "cmd_inv": 96
+    },
+    {
+     "key": 34,
+     "cmd": 71,
+     "cmd_inv": 184
+    },
+    {
+     "key": 65,
+     "cmd": 71,
+     "cmd_inv": 184
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "label": "royal sky 1220.set",
+   "files": [
+    "royal sky 1220.set"
+   ],
+   "button_count": 29,
+   "buttons": [
+    {
+     "key": 48,
+     "cmd": 79,
+     "cmd_inv": 176
+    },
+    {
+     "key": 49,
+     "cmd": 103,
+     "cmd_inv": 152
+    },
+    {
+     "key": 50,
+     "cmd": 39,
+     "cmd_inv": 216
+    },
+    {
+     "key": 51,
+     "cmd": 127,
+     "cmd_inv": 128
+    },
+    {
+     "key": 52,
+     "cmd": 119,
+     "cmd_inv": 136
+    },
+    {
+     "key": 53,
+     "cmd": 87,
+     "cmd_inv": 168
+    },
+    {
+     "key": 54,
+     "cmd": 23,
+     "cmd_inv": 232
+    },
+    {
+     "key": 55,
+     "cmd": 159,
+     "cmd_inv": 96
+    },
+    {
+     "key": 56,
+     "cmd": 183,
+     "cmd_inv": 72
+    },
+    {
+     "key": 57,
+     "cmd": 175,
+     "cmd_inv": 80
+    },
+    {
+     "key": 10,
+     "cmd": 135,
+     "cmd_inv": 120
+    },
+    {
+     "key": 11,
+     "cmd": 143,
+     "cmd_inv": 112
+    },
+    {
+     "key": 12,
+     "cmd": 167,
+     "cmd_inv": 88
+    },
+    {
+     "key": 13,
+     "cmd": 199,
+     "cmd_inv": 56
+    },
+    {
+     "key": 14,
+     "cmd": 95,
+     "cmd_inv": 160
+    },
+    {
+     "key": 15,
+     "cmd": 207,
+     "cmd_inv": 48
+    },
+    {
+     "key": 16,
+     "cmd": 111,
+     "cmd_inv": 144
+    },
+    {
+     "key": 18,
+     "cmd": 63,
+     "cmd_inv": 192
+    },
+    {
+     "key": 17,
+     "cmd": 205,
+     "cmd_inv": 50
+    },
+    {
+     "key": 19,
+     "cmd": 221,
+     "cmd_inv": 34
+    },
+    {
+     "key": 20,
+     "cmd": 117,
+     "cmd_inv": 138
+    },
+    {
+     "key": 21,
+     "cmd": 77,
+     "cmd_inv": 178
+    },
+    {
+     "key": 23,
+     "cmd": 191,
+     "cmd_inv": 64
+    },
+    {
+     "key": 24,
+     "cmd": 47,
+     "cmd_inv": 208
+    },
+    {
+     "key": 25,
+     "cmd": 197,
+     "cmd_inv": 58
+    },
+    {
+     "key": 26,
+     "cmd": 253,
+     "cmd_inv": 2
+    },
+    {
+     "key": 27,
+     "cmd": 125,
+     "cmd_inv": 130
+    },
+    {
+     "key": 33,
+     "cmd": 7,
+     "cmd_inv": 248
+    },
+    {
+     "key": 34,
+     "cmd": 15,
+     "cmd_inv": 240
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "label": "sanyo gold .set",
+   "files": [
+    "sanyo gold .set",
+    "starcom c1"
+   ],
+   "button_count": 24,
+   "buttons": [
+    {
+     "key": 48,
+     "cmd": 30,
+     "cmd_inv": 225
+    },
+    {
+     "key": 49,
+     "cmd": 158,
+     "cmd_inv": 97
+    },
+    {
+     "key": 50,
+     "cmd": 94,
+     "cmd_inv": 161
+    },
+    {
+     "key": 51,
+     "cmd": 46,
+     "cmd_inv": 209
+    },
+    {
+     "key": 52,
+     "cmd": 174,
+     "cmd_inv": 81
+    },
+    {
+     "key": 53,
+     "cmd": 110,
+     "cmd_inv": 145
+    },
+    {
+     "key": 54,
+     "cmd": 14,
+     "cmd_inv": 241
+    },
+    {
+     "key": 55,
+     "cmd": 142,
+     "cmd_inv": 113
+    },
+    {
+     "key": 56,
+     "cmd": 78,
+     "cmd_inv": 177
+    },
+    {
+     "key": 57,
+     "cmd": 246,
+     "cmd_inv": 9
+    },
+    {
+     "key": 10,
+     "cmd": 190,
+     "cmd_inv": 65
+    },
+    {
+     "key": 11,
+     "cmd": 126,
+     "cmd_inv": 129
+    },
+    {
+     "key": 12,
+     "cmd": 238,
+     "cmd_inv": 17
+    },
+    {
+     "key": 13,
+     "cmd": 54,
+     "cmd_inv": 201
+    },
+    {
+     "key": 14,
+     "cmd": 102,
+     "cmd_inv": 153
+    },
+    {
+     "key": 15,
+     "cmd": 150,
+     "cmd_inv": 105
+    },
+    {
+     "key": 16,
+     "cmd": 222,
+     "cmd_inv": 33
+    },
+    {
+     "key": 18,
+     "cmd": 214,
+     "cmd_inv": 41
+    },
+    {
+     "key": 17,
+     "cmd": 198,
+     "cmd_inv": 57
+    },
+    {
+     "key": 19,
+     "cmd": 22,
+     "cmd_inv": 233
+    },
+    {
+     "key": 21,
+     "cmd": 230,
+     "cmd_inv": 25
+    },
+    {
+     "key": 24,
+     "cmd": 62,
+     "cmd_inv": 193
+    },
+    {
+     "key": 27,
+     "cmd": 166,
+     "cmd_inv": 89
+    },
+    {
+     "key": 42,
+     "cmd": 166,
+     "cmd_inv": 89
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "label": "اى تراك 1800الصينى.set",
+   "files": [
+    "اى تراك 1800الصينى.set",
+    "ايجل 2500.set",
+    "سوبر تراك.set",
+    "سوبر ديجتال9000.set"
+   ],
+   "button_count": 31,
+   "buttons": [
+    {
+     "key": 48,
+     "cmd": 79,
+     "cmd_inv": 176
+    },
+    {
+     "key": 49,
+     "cmd": 103,
+     "cmd_inv": 152
+    },
+    {
+     "key": 50,
+     "cmd": 39,
+     "cmd_inv": 216
+    },
+    {
+     "key": 51,
+     "cmd": 127,
+     "cmd_inv": 128
+    },
+    {
+     "key": 52,
+     "cmd": 119,
+     "cmd_inv": 136
+    },
+    {
+     "key": 53,
+     "cmd": 87,
+     "cmd_inv": 168
+    },
+    {
+     "key": 54,
+     "cmd": 23,
+     "cmd_inv": 232
+    },
+    {
+     "key": 55,
+     "cmd": 159,
+     "cmd_inv": 96
+    },
+    {
+     "key": 56,
+     "cmd": 183,
+     "cmd_inv": 72
+    },
+    {
+     "key": 57,
+     "cmd": 175,
+     "cmd_inv": 80
+    },
+    {
+     "key": 10,
+     "cmd": 135,
+     "cmd_inv": 120
+    },
+    {
+     "key": 11,
+     "cmd": 143,
+     "cmd_inv": 112
+    },
+    {
+     "key": 12,
+     "cmd": 167,
+     "cmd_inv": 88
+    },
+    {
+     "key": 13,
+     "cmd": 199,
+     "cmd_inv": 56
+    },
+    {
+     "key": 14,
+     "cmd": 95,
+     "cmd_inv": 160
+    },
+    {
+     "key": 15,
+     "cmd": 207,
+     "cmd_inv": 48
+    },
+    {
+     "key": 16,
+     "cmd": 111,
+     "cmd_inv": 144
+    },
+    {
+     "key": 18,
+     "cmd": 63,
+     "cmd_inv": 192
+    },
+    {
+     "key": 17,
+     "cmd": 205,
+     "cmd_inv": 50
+    },
+    {
+     "key": 19,
+     "cmd": 221,
+     "cmd_inv": 34
+    },
+    {
+     "key": 20,
+     "cmd": 117,
+     "cmd_inv": 138
+    },
+    {
+     "key": 21,
+     "cmd": 77,
+     "cmd_inv": 178
+    },
+    {
+     "key": 23,
+     "cmd": 191,
+     "cmd_inv": 64
+    },
+    {
+     "key": 24,
+     "cmd": 47,
+     "cmd_inv": 208
+    },
+    {
+     "key": 25,
+     "cmd": 197,
+     "cmd_inv": 58
+    },
+    {
+     "key": 26,
+     "cmd": 253,
+     "cmd_inv": 2
+    },
+    {
+     "key": 27,
+     "cmd": 7,
+     "cmd_inv": 248
+    },
+    {
+     "key": 33,
+     "cmd": 125,
+     "cmd_inv": 130
+    },
+    {
+     "key": 34,
+     "cmd": 15,
+     "cmd_inv": 240
+    },
+    {
+     "key": 38,
+     "cmd": 53,
+     "cmd_inv": 202
+    },
+    {
+     "key": 39,
+     "cmd": 239,
+     "cmd_inv": 16
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "label": "تكنو سات 1111.set",
+   "files": [
+    "تكنو سات 1111.set"
+   ],
+   "button_count": 24,
+   "buttons": [
+    {
+     "key": 48,
+     "cmd": 30,
+     "cmd_inv": 225
+    },
+    {
+     "key": 49,
+     "cmd": 158,
+     "cmd_inv": 97
+    },
+    {
+     "key": 50,
+     "cmd": 94,
+     "cmd_inv": 161
+    },
+    {
+     "key": 51,
+     "cmd": 46,
+     "cmd_inv": 209
+    },
+    {
+     "key": 52,
+     "cmd": 174,
+     "cmd_inv": 81
+    },
+    {
+     "key": 53,
+     "cmd": 110,
+     "cmd_inv": 145
+    },
+    {
+     "key": 54,
+     "cmd": 14,
+     "cmd_inv": 241
+    },
+    {
+     "key": 55,
+     "cmd": 142,
+     "cmd_inv": 113
+    },
+    {
+     "key": 56,
+     "cmd": 78,
+     "cmd_inv": 177
+    },
+    {
+     "key": 57,
+     "cmd": 246,
+     "cmd_inv": 9
+    },
+    {
+     "key": 10,
+     "cmd": 190,
+     "cmd_inv": 65
+    },
+    {
+     "key": 11,
+     "cmd": 126,
+     "cmd_inv": 129
+    },
+    {
+     "key": 12,
+     "cmd": 238,
+     "cmd_inv": 17
+    },
+    {
+     "key": 13,
+     "cmd": 54,
+     "cmd_inv": 201
+    },
+    {
+     "key": 14,
+     "cmd": 102,
+     "cmd_inv": 153
+    },
+    {
+     "key": 15,
+     "cmd": 150,
+     "cmd_inv": 105
+    },
+    {
+     "key": 16,
+     "cmd": 222,
+     "cmd_inv": 33
+    },
+    {
+     "key": 18,
+     "cmd": 214,
+     "cmd_inv": 41
+    },
+    {
+     "key": 17,
+     "cmd": 198,
+     "cmd_inv": 57
+    },
+    {
+     "key": 19,
+     "cmd": 22,
+     "cmd_inv": 233
+    },
+    {
+     "key": 21,
+     "cmd": 230,
+     "cmd_inv": 25
+    },
+    {
+     "key": 24,
+     "cmd": 38,
+     "cmd_inv": 217
+    },
+    {
+     "key": 26,
+     "cmd": 62,
+     "cmd_inv": 193
+    },
+    {
+     "key": 27,
+     "cmd": 166,
+     "cmd_inv": 89
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "label": "جاك 1 ان.set",
+   "files": [
+    "جاك 1 ان.set"
+   ],
+   "button_count": 35,
+   "buttons": [
+    {
+     "key": 48,
+     "cmd": 30,
+     "cmd_inv": 225
+    },
+    {
+     "key": 49,
+     "cmd": 158,
+     "cmd_inv": 97
+    },
+    {
+     "key": 50,
+     "cmd": 94,
+     "cmd_inv": 161
+    },
+    {
+     "key": 51,
+     "cmd": 46,
+     "cmd_inv": 209
+    },
+    {
+     "key": 52,
+     "cmd": 174,
+     "cmd_inv": 81
+    },
+    {
+     "key": 53,
+     "cmd": 110,
+     "cmd_inv": 145
+    },
+    {
+     "key": 54,
+     "cmd": 14,
+     "cmd_inv": 241
+    },
+    {
+     "key": 55,
+     "cmd": 142,
+     "cmd_inv": 113
+    },
+    {
+     "key": 56,
+     "cmd": 78,
+     "cmd_inv": 177
+    },
+    {
+     "key": 57,
+     "cmd": 246,
+     "cmd_inv": 9
+    },
+    {
+     "key": 10,
+     "cmd": 190,
+     "cmd_inv": 65
+    },
+    {
+     "key": 11,
+     "cmd": 126,
+     "cmd_inv": 129
+    },
+    {
+     "key": 12,
+     "cmd": 238,
+     "cmd_inv": 17
+    },
+    {
+     "key": 13,
+     "cmd": 54,
+     "cmd_inv": 201
+    },
+    {
+     "key": 14,
+     "cmd": 102,
+     "cmd_inv": 153
+    },
+    {
+     "key": 15,
+     "cmd": 150,
+     "cmd_inv": 105
+    },
+    {
+     "key": 16,
+     "cmd": 222,
+     "cmd_inv": 33
+    },
+    {
+     "key": 18,
+     "cmd": 214,
+     "cmd_inv": 41
+    },
+    {
+     "key": 17,
+     "cmd": 198,
+     "cmd_inv": 57
+    },
+    {
+     "key": 19,
+     "cmd": 134,
+     "cmd_inv": 121
+    },
+    {
+     "key": 20,
+     "cmd": 22,
+     "cmd_inv": 233
+    },
+    {
+     "key": 21,
+     "cmd": 166,
+     "cmd_inv": 89
+    },
+    {
+     "key": 23,
+     "cmd": 230,
+     "cmd_inv": 25
+    },
+    {
+     "key": 24,
+     "cmd": 254,
+     "cmd_inv": 1
+    },
+    {
+     "key": 25,
+     "cmd": 38,
+     "cmd_inv": 217
+    },
+    {
+     "key": 26,
+     "cmd": 62,
+     "cmd_inv": 193
+    },
+    {
+     "key": 27,
+     "cmd": 196,
+     "cmd_inv": 59
+    },
+    {
+     "key": 28,
+     "cmd": 6,
+     "cmd_inv": 249
+    },
+    {
+     "key": 41,
+     "cmd": 220,
+     "cmd_inv": 35
+    },
+    {
+     "key": 42,
+     "cmd": 86,
+     "cmd_inv": 169
+    },
+    {
+     "key": 44,
+     "cmd": 212,
+     "cmd_inv": 43
+    },
+    {
+     "key": 60,
+     "cmd": 70,
+     "cmd_inv": 185
+    },
+    {
+     "key": 10,
+     "cmd": 188,
+     "cmd_inv": 67
+    },
+    {
+     "key": 11,
+     "cmd": 118,
+     "cmd_inv": 137
+    },
+    {
+     "key": 12,
+     "cmd": 12,
+     "cmd_inv": 243
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "label": "جاك 444  القديم بدون الترا.set",
+   "files": [
+    "جاك 444  القديم بدون الترا.set"
+   ],
+   "button_count": 28,
+   "buttons": [
+    {
+     "key": 48,
+     "cmd": 23,
+     "cmd_inv": 232
+    },
+    {
+     "key": 49,
+     "cmd": 151,
+     "cmd_inv": 104
+    },
+    {
+     "key": 50,
+     "cmd": 87,
+     "cmd_inv": 168
+    },
+    {
+     "key": 51,
+     "cmd": 215,
+     "cmd_inv": 40
+    },
+    {
+     "key": 52,
+     "cmd": 55,
+     "cmd_inv": 200
+    },
+    {
+     "key": 53,
+     "cmd": 183,
+     "cmd_inv": 72
+    },
+    {
+     "key": 54,
+     "cmd": 119,
+     "cmd_inv": 136
+    },
+    {
+     "key": 55,
+     "cmd": 247,
+     "cmd_inv": 8
+    },
+    {
+     "key": 56,
+     "cmd": 15,
+     "cmd_inv": 240
+    },
+    {
+     "key": 57,
+     "cmd": 31,
+     "cmd_inv": 224
+    },
+    {
+     "key": 10,
+     "cmd": 95,
+     "cmd_inv": 160
+    },
+    {
+     "key": 11,
+     "cmd": 191,
+     "cmd_inv": 64
+    },
+    {
+     "key": 12,
+     "cmd": 175,
+     "cmd_inv": 80
+    },
+    {
+     "key": 13,
+     "cmd": 239,
+     "cmd_inv": 16
+    },
+    {
+     "key": 14,
+     "cmd": 159,
+     "cmd_inv": 96
+    },
+    {
+     "key": 15,
+     "cmd": 255,
+     "cmd_inv": 0
+    },
+    {
+     "key": 16,
+     "cmd": 231,
+     "cmd_inv": 24
+    },
+    {
+     "key": 18,
+     "cmd": 39,
+     "cmd_inv": 216
+    },
+    {
+     "key": 17,
+     "cmd": 223,
+     "cmd_inv": 32
+    },
+    {
+     "key": 19,
+     "cmd": 207,
+     "cmd_inv": 48
+    },
+    {
+     "key": 20,
+     "cmd": 63,
+     "cmd_inv": 192
+    },
+    {
+     "key": 21,
+     "cmd": 127,
+     "cmd_inv": 128
+    },
+    {
+     "key": 23,
+     "cmd": 79,
+     "cmd_inv": 176
+    },
+    {
+     "key": 24,
+     "cmd": 71,
+     "cmd_inv": 184
+    },
+    {
+     "key": 25,
+     "cmd": 103,
+     "cmd_inv": 152
+    },
+    {
+     "key": 26,
+     "cmd": 167,
+     "cmd_inv": 88
+    },
+    {
+     "key": 27,
+     "cmd": 7,
+     "cmd_inv": 248
+    },
+    {
+     "key": 33,
+     "cmd": 47,
+     "cmd_inv": 208
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "label": "جاك سات الجديد 100-200-300.set",
+   "files": [
+    "جاك سات الجديد 100-200-300.set"
+   ],
+   "button_count": 31,
+   "buttons": [
+    {
+     "key": 48,
+     "cmd": 111,
+     "cmd_inv": 144
+    },
+    {
+     "key": 49,
+     "cmd": 71,
+     "cmd_inv": 184
+    },
+    {
+     "key": 50,
+     "cmd": 7,
+     "cmd_inv": 248
+    },
+    {
+     "key": 51,
+     "cmd": 79,
+     "cmd_inv": 176
+    },
+    {
+     "key": 52,
+     "cmd": 103,
+     "cmd_inv": 152
+    },
+    {
+     "key": 53,
+     "cmd": 39,
+     "cmd_inv": 216
+    },
+    {
+     "key": 54,
+     "cmd": 119,
+     "cmd_inv": 136
+    },
+    {
+     "key": 55,
+     "cmd": 87,
+     "cmd_inv": 168
+    },
+    {
+     "key": 56,
+     "cmd": 23,
+     "cmd_inv": 232
+    },
+    {
+     "key": 57,
+     "cmd": 143,
+     "cmd_inv": 112
+    },
+    {
+     "key": 10,
+     "cmd": 167,
+     "cmd_inv": 88
+    },
+    {
+     "key": 11,
+     "cmd": 63,
+     "cmd_inv": 192
+    },
+    {
+     "key": 12,
+     "cmd": 191,
+     "cmd_inv": 64
+    },
+    {
+     "key": 13,
+     "cmd": 53,
+     "cmd_inv": 202
+    },
+    {
+     "key": 14,
+     "cmd": 31,
+     "cmd_inv": 224
+    },
+    {
+     "key": 15,
+     "cmd": 231,
+     "cmd_inv": 24
+    },
+    {
+     "key": 16,
+     "cmd": 199,
+     "cmd_inv": 56
+    },
+    {
+     "key": 18,
+     "cmd": 215,
+     "cmd_inv": 40
+    },
+    {
+     "key": 17,
+     "cmd": 151,
+     "cmd_inv": 104
+    },
+    {
+     "key": 19,
+     "cmd": 223,
+     "cmd_inv": 32
+    },
+    {
+     "key": 20,
+     "cmd": 37,
+     "cmd_inv": 218
+    },
+    {
+     "key": 21,
+     "cmd": 95,
+     "cmd_inv": 160
+    },
+    {
+     "key": 23,
+     "cmd": 13,
+     "cmd_inv": 242
+    },
+    {
+     "key": 24,
+     "cmd": 21,
+     "cmd_inv": 234
+    },
+    {
+     "key": 25,
+     "cmd": 45,
+     "cmd_inv": 210
+    },
+    {
+     "key": 26,
+     "cmd": 221,
+     "cmd_inv": 34
+    },
+    {
+     "key": 27,
+     "cmd": 207,
+     "cmd_inv": 48
+    },
+    {
+     "key": 31,
+     "cmd": 239,
+     "cmd_inv": 16
+    },
+    {
+     "key": 32,
+     "cmd": 15,
+     "cmd_inv": 240
+    },
+    {
+     "key": 33,
+     "cmd": 61,
+     "cmd_inv": 194
+    },
+    {
+     "key": 34,
+     "cmd": 255,
+     "cmd_inv": 0
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "label": "جاك333 الجديد رموت اسود.set",
+   "files": [
+    "جاك333 الجديد رموت اسود.set"
+   ],
+   "button_count": 30,
+   "buttons": [
+    {
+     "key": 48,
+     "cmd": 111,
+     "cmd_inv": 144
+    },
+    {
+     "key": 49,
+     "cmd": 71,
+     "cmd_inv": 184
+    },
+    {
+     "key": 50,
+     "cmd": 7,
+     "cmd_inv": 248
+    },
+    {
+     "key": 51,
+     "cmd": 79,
+     "cmd_inv": 176
+    },
+    {
+     "key": 52,
+     "cmd": 103,
+     "cmd_inv": 152
+    },
+    {
+     "key": 53,
+     "cmd": 39,
+     "cmd_inv": 216
+    },
+    {
+     "key": 54,
+     "cmd": 119,
+     "cmd_inv": 136
+    },
+    {
+     "key": 55,
+     "cmd": 87,
+     "cmd_inv": 168
+    },
+    {
+     "key": 56,
+     "cmd": 23,
+     "cmd_inv": 232
+    },
+    {
+     "key": 57,
+     "cmd": 143,
+     "cmd_inv": 112
+    },
+    {
+     "key": 10,
+     "cmd": 167,
+     "cmd_inv": 88
+    },
+    {
+     "key": 11,
+     "cmd": 63,
+     "cmd_inv": 192
+    },
+    {
+     "key": 12,
+     "cmd": 191,
+     "cmd_inv": 64
+    },
+    {
+     "key": 13,
+     "cmd": 53,
+     "cmd_inv": 202
+    },
+    {
+     "key": 14,
+     "cmd": 31,
+     "cmd_inv": 224
+    },
+    {
+     "key": 15,
+     "cmd": 231,
+     "cmd_inv": 24
+    },
+    {
+     "key": 16,
+     "cmd": 199,
+     "cmd_inv": 56
+    },
+    {
+     "key": 18,
+     "cmd": 215,
+     "cmd_inv": 40
+    },
+    {
+     "key": 17,
+     "cmd": 223,
+     "cmd_inv": 32
+    },
+    {
+     "key": 19,
+     "cmd": 247,
+     "cmd_inv": 8
+    },
+    {
+     "key": 20,
+     "cmd": 13,
+     "cmd_inv": 242
+    },
+    {
+     "key": 21,
+     "cmd": 21,
+     "cmd_inv": 234
+    },
+    {
+     "key": 23,
+     "cmd": 255,
+     "cmd_inv": 0
+    },
+    {
+     "key": 25,
+     "cmd": 127,
+     "cmd_inv": 128
+    },
+    {
+     "key": 26,
+     "cmd": 151,
+     "cmd_inv": 104
+    },
+    {
+     "key": 27,
+     "cmd": 55,
+     "cmd_inv": 200
+    },
+    {
+     "key": 35,
+     "cmd": 159,
+     "cmd_inv": 96
+    },
+    {
+     "key": 41,
+     "cmd": 47,
+     "cmd_inv": 208
+    },
+    {
+     "key": 42,
+     "cmd": 37,
+     "cmd_inv": 218
+    },
+    {
+     "key": 44,
+     "cmd": 95,
+     "cmd_inv": 160
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "label": "مديا ستار 999.set",
+   "files": [
+    "مديا ستار 999.set"
+   ],
+   "button_count": 32,
+   "buttons": [
+    {
+     "key": 48,
+     "cmd": 111,
+     "cmd_inv": 144
+    },
+    {
+     "key": 49,
+     "cmd": 71,
+     "cmd_inv": 184
+    },
+    {
+     "key": 50,
+     "cmd": 7,
+     "cmd_inv": 248
+    },
+    {
+     "key": 51,
+     "cmd": 79,
+     "cmd_inv": 176
+    },
+    {
+     "key": 52,
+     "cmd": 103,
+     "cmd_inv": 152
+    },
+    {
+     "key": 53,
+     "cmd": 39,
+     "cmd_inv": 216
+    },
+    {
+     "key": 54,
+     "cmd": 119,
+     "cmd_inv": 136
+    },
+    {
+     "key": 55,
+     "cmd": 87,
+     "cmd_inv": 168
+    },
+    {
+     "key": 56,
+     "cmd": 23,
+     "cmd_inv": 232
+    },
+    {
+     "key": 57,
+     "cmd": 143,
+     "cmd_inv": 112
+    },
+    {
+     "key": 10,
+     "cmd": 167,
+     "cmd_inv": 88
+    },
+    {
+     "key": 11,
+     "cmd": 63,
+     "cmd_inv": 192
+    },
+    {
+     "key": 12,
+     "cmd": 191,
+     "cmd_inv": 64
+    },
+    {
+     "key": 13,
+     "cmd": 53,
+     "cmd_inv": 202
+    },
+    {
+     "key": 14,
+     "cmd": 31,
+     "cmd_inv": 224
+    },
+    {
+     "key": 15,
+     "cmd": 231,
+     "cmd_inv": 24
+    },
+    {
+     "key": 16,
+     "cmd": 199,
+     "cmd_inv": 56
+    },
+    {
+     "key": 18,
+     "cmd": 215,
+     "cmd_inv": 40
+    },
+    {
+     "key": 17,
+     "cmd": 151,
+     "cmd_inv": 104
+    },
+    {
+     "key": 19,
+     "cmd": 223,
+     "cmd_inv": 32
+    },
+    {
+     "key": 20,
+     "cmd": 37,
+     "cmd_inv": 218
+    },
+    {
+     "key": 21,
+     "cmd": 95,
+     "cmd_inv": 160
+    },
+    {
+     "key": 23,
+     "cmd": 13,
+     "cmd_inv": 242
+    },
+    {
+     "key": 24,
+     "cmd": 21,
+     "cmd_inv": 234
+    },
+    {
+     "key": 25,
+     "cmd": 45,
+     "cmd_inv": 210
+    },
+    {
+     "key": 26,
+     "cmd": 221,
+     "cmd_inv": 34
+    },
+    {
+     "key": 27,
+     "cmd": 207,
+     "cmd_inv": 48
+    },
+    {
+     "key": 31,
+     "cmd": 239,
+     "cmd_inv": 16
+    },
+    {
+     "key": 32,
+     "cmd": 61,
+     "cmd_inv": 194
+    },
+    {
+     "key": 33,
+     "cmd": 15,
+     "cmd_inv": 240
+    },
+    {
+     "key": 34,
+     "cmd": 255,
+     "cmd_inv": 0
+    },
+    {
+     "key": 41,
+     "cmd": 255,
+     "cmd_inv": 0
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "label": "مديا ستار 999.set",
+   "files": [
+    "مديا ستار 999.set"
+   ],
+   "button_count": 32,
+   "buttons": [
+    {
+     "key": 48,
+     "cmd": 127,
+     "cmd_inv": 128
+    },
+    {
+     "key": 49,
+     "cmd": 191,
+     "cmd_inv": 64
+    },
+    {
+     "key": 50,
+     "cmd": 63,
+     "cmd_inv": 192
+    },
+    {
+     "key": 51,
+     "cmd": 223,
+     "cmd_inv": 32
+    },
+    {
+     "key": 52,
+     "cmd": 95,
+     "cmd_inv": 160
+    },
+    {
+     "key": 53,
+     "cmd": 159,
+     "cmd_inv": 96
+    },
+    {
+     "key": 54,
+     "cmd": 31,
+     "cmd_inv": 224
+    },
+    {
+     "key": 55,
+     "cmd": 239,
+     "cmd_inv": 16
+    },
+    {
+     "key": 56,
+     "cmd": 111,
+     "cmd_inv": 144
+    },
+    {
+     "key": 57,
+     "cmd": 15,
+     "cmd_inv": 240
+    },
+    {
+     "key": 10,
+     "cmd": 87,
+     "cmd_inv": 168
+    },
+    {
+     "key": 11,
+     "cmd": 183,
+     "cmd_inv": 72
+    },
+    {
+     "key": 12,
+     "cmd": 71,
+     "cmd_inv": 184
+    },
+    {
+     "key": 13,
+     "cmd": 135,
+     "cmd_inv": 120
+    },
+    {
+     "key": 14,
+     "cmd": 255,
+     "cmd_inv": 0
+    },
+    {
+     "key": 15,
+     "cmd": 199,
+     "cmd_inv": 56
+    },
+    {
+     "key": 16,
+     "cmd": 207,
+     "cmd_inv": 48
+    },
+    {
+     "key": 18,
+     "cmd": 175,
+     "cmd_inv": 80
+    },
+    {
+     "key": 17,
+     "cmd": 103,
+     "cmd_inv": 152
+    },
+    {
+     "key": 19,
+     "cmd": 23,
+     "cmd_inv": 232
+    },
+    {
+     "key": 20,
+     "cmd": 7,
+     "cmd_inv": 248
+    },
+    {
+     "key": 24,
+     "cmd": 143,
+     "cmd_inv": 112
+    },
+    {
+     "key": 25,
+     "cmd": 215,
+     "cmd_inv": 40
+    },
+    {
+     "key": 26,
+     "cmd": 247,
+     "cmd_inv": 8
+    },
+    {
+     "key": 27,
+     "cmd": 79,
+     "cmd_inv": 176
+    },
+    {
+     "key": 29,
+     "cmd": 119,
+     "cmd_inv": 136
+    },
+    {
+     "key": 30,
+     "cmd": 47,
+     "cmd_inv": 208
+    },
+    {
+     "key": 45,
+     "cmd": 167,
+     "cmd_inv": 88
+    },
+    {
+     "key": 46,
+     "cmd": 39,
+     "cmd_inv": 216
+    },
+    {
+     "key": 47,
+     "cmd": 55,
+     "cmd_inv": 200
+    },
+    {
+     "key": 58,
+     "cmd": 151,
+     "cmd_inv": 104
+    },
+    {
+     "key": 65,
+     "cmd": 151,
+     "cmd_inv": 104
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "label": "نيو سات 1000.set",
+   "files": [
+    "نيو سات 1000.set"
+   ],
+   "button_count": 30,
+   "buttons": [
+    {
+     "key": 48,
+     "cmd": 111,
+     "cmd_inv": 144
+    },
+    {
+     "key": 49,
+     "cmd": 71,
+     "cmd_inv": 184
+    },
+    {
+     "key": 50,
+     "cmd": 7,
+     "cmd_inv": 248
+    },
+    {
+     "key": 51,
+     "cmd": 79,
+     "cmd_inv": 176
+    },
+    {
+     "key": 52,
+     "cmd": 103,
+     "cmd_inv": 152
+    },
+    {
+     "key": 53,
+     "cmd": 39,
+     "cmd_inv": 216
+    },
+    {
+     "key": 54,
+     "cmd": 119,
+     "cmd_inv": 136
+    },
+    {
+     "key": 55,
+     "cmd": 87,
+     "cmd_inv": 168
+    },
+    {
+     "key": 56,
+     "cmd": 23,
+     "cmd_inv": 232
+    },
+    {
+     "key": 57,
+     "cmd": 143,
+     "cmd_inv": 112
+    },
+    {
+     "key": 10,
+     "cmd": 167,
+     "cmd_inv": 88
+    },
+    {
+     "key": 11,
+     "cmd": 63,
+     "cmd_inv": 192
+    },
+    {
+     "key": 12,
+     "cmd": 191,
+     "cmd_inv": 64
+    },
+    {
+     "key": 13,
+     "cmd": 53,
+     "cmd_inv": 202
+    },
+    {
+     "key": 14,
+     "cmd": 31,
+     "cmd_inv": 224
+    },
+    {
+     "key": 15,
+     "cmd": 231,
+     "cmd_inv": 24
+    },
+    {
+     "key": 16,
+     "cmd": 199,
+     "cmd_inv": 56
+    },
+    {
+     "key": 18,
+     "cmd": 215,
+     "cmd_inv": 40
+    },
+    {
+     "key": 17,
+     "cmd": 223,
+     "cmd_inv": 32
+    },
+    {
+     "key": 19,
+     "cmd": 247,
+     "cmd_inv": 8
+    },
+    {
+     "key": 20,
+     "cmd": 47,
+     "cmd_inv": 208
+    },
+    {
+     "key": 21,
+     "cmd": 159,
+     "cmd_inv": 96
+    },
+    {
+     "key": 23,
+     "cmd": 55,
+     "cmd_inv": 200
+    },
+    {
+     "key": 24,
+     "cmd": 255,
+     "cmd_inv": 0
+    },
+    {
+     "key": 25,
+     "cmd": 127,
+     "cmd_inv": 128
+    },
+    {
+     "key": 26,
+     "cmd": 151,
+     "cmd_inv": 104
+    },
+    {
+     "key": 27,
+     "cmd": 61,
+     "cmd_inv": 194
+    },
+    {
+     "key": 33,
+     "cmd": 15,
+     "cmd_inv": 240
+    },
+    {
+     "key": 34,
+     "cmd": 29,
+     "cmd_inv": 226
+    },
+    {
+     "key": 41,
+     "cmd": 95,
+     "cmd_inv": 160
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "label": "هيروشيما ف3 الصينى الاسود.set",
+   "files": [
+    "هيروشيما ف3 الصينى الاسود.set"
+   ],
+   "button_count": 33,
+   "buttons": [
+    {
+     "key": 48,
+     "cmd": 127,
+     "cmd_inv": 128
+    },
+    {
+     "key": 49,
+     "cmd": 191,
+     "cmd_inv": 64
+    },
+    {
+     "key": 50,
+     "cmd": 63,
+     "cmd_inv": 192
+    },
+    {
+     "key": 51,
+     "cmd": 223,
+     "cmd_inv": 32
+    },
+    {
+     "key": 52,
+     "cmd": 95,
+     "cmd_inv": 160
+    },
+    {
+     "key": 53,
+     "cmd": 159,
+     "cmd_inv": 96
+    },
+    {
+     "key": 54,
+     "cmd": 31,
+     "cmd_inv": 224
+    },
+    {
+     "key": 55,
+     "cmd": 239,
+     "cmd_inv": 16
+    },
+    {
+     "key": 56,
+     "cmd": 111,
+     "cmd_inv": 144
+    },
+    {
+     "key": 57,
+     "cmd": 119,
+     "cmd_inv": 136
+    },
+    {
+     "key": 10,
+     "cmd": 247,
+     "cmd_inv": 8
+    },
+    {
+     "key": 11,
+     "cmd": 47,
+     "cmd_inv": 208
+    },
+    {
+     "key": 12,
+     "cmd": 143,
+     "cmd_inv": 112
+    },
+    {
+     "key": 13,
+     "cmd": 151,
+     "cmd_inv": 104
+    },
+    {
+     "key": 14,
+     "cmd": 79,
+     "cmd_inv": 176
+    },
+    {
+     "key": 15,
+     "cmd": 7,
+     "cmd_inv": 248
+    },
+    {
+     "key": 16,
+     "cmd": 175,
+     "cmd_inv": 80
+    },
+    {
+     "key": 18,
+     "cmd": 103,
+     "cmd_inv": 152
+    },
+    {
+     "key": 17,
+     "cmd": 61,
+     "cmd_inv": 194
+    },
+    {
+     "key": 19,
+     "cmd": 125,
+     "cmd_inv": 130
+    },
+    {
+     "key": 20,
+     "cmd": 253,
+     "cmd_inv": 2
+    },
+    {
+     "key": 21,
+     "cmd": 157,
+     "cmd_inv": 98
+    },
+    {
+     "key": 23,
+     "cmd": 215,
+     "cmd_inv": 40
+    },
+    {
+     "key": 24,
+     "cmd": 71,
+     "cmd_inv": 184
+    },
+    {
+     "key": 25,
+     "cmd": 199,
+     "cmd_inv": 56
+    },
+    {
+     "key": 26,
+     "cmd": 183,
+     "cmd_inv": 72
+    },
+    {
+     "key": 27,
+     "cmd": 135,
+     "cmd_inv": 120
+    },
+    {
+     "key": 33,
+     "cmd": 55,
+     "cmd_inv": 200
+    },
+    {
+     "key": 34,
+     "cmd": 189,
+     "cmd_inv": 66
+    },
+    {
+     "key": 40,
+     "cmd": 245,
+     "cmd_inv": 10
+    },
+    {
+     "key": 59,
+     "cmd": 237,
+     "cmd_inv": 18
+    },
+    {
+     "key": 60,
+     "cmd": 213,
+     "cmd_inv": 42
+    },
+    {
+     "key": 61,
+     "cmd": 222,
+     "cmd_inv": 33
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "label": "قيم ريموت بدون صف +GOTO.set",
+   "files": [
+    "قيم ريموت بدون صف +GOTO.set",
+    "قيم ريموت بدون صف +TIMER.set"
+   ],
+   "button_count": 30,
+   "buttons": [
+    {
+     "key": 48,
+     "cmd": 23,
+     "cmd_inv": 232
+    },
+    {
+     "key": 49,
+     "cmd": 151,
+     "cmd_inv": 104
+    },
+    {
+     "key": 50,
+     "cmd": 87,
+     "cmd_inv": 168
+    },
+    {
+     "key": 51,
+     "cmd": 215,
+     "cmd_inv": 40
+    },
+    {
+     "key": 52,
+     "cmd": 55,
+     "cmd_inv": 200
+    },
+    {
+     "key": 53,
+     "cmd": 183,
+     "cmd_inv": 72
+    },
+    {
+     "key": 54,
+     "cmd": 119,
+     "cmd_inv": 136
+    },
+    {
+     "key": 55,
+     "cmd": 247,
+     "cmd_inv": 8
+    },
+    {
+     "key": 56,
+     "cmd": 15,
+     "cmd_inv": 240
+    },
+    {
+     "key": 57,
+     "cmd": 31,
+     "cmd_inv": 224
+    },
+    {
+     "key": 10,
+     "cmd": 95,
+     "cmd_inv": 160
+    },
+    {
+     "key": 11,
+     "cmd": 191,
+     "cmd_inv": 64
+    },
+    {
+     "key": 12,
+     "cmd": 175,
+     "cmd_inv": 80
+    },
+    {
+     "key": 13,
+     "cmd": 239,
+     "cmd_inv": 16
+    },
+    {
+     "key": 14,
+     "cmd": 159,
+     "cmd_inv": 96
+    },
+    {
+     "key": 15,
+     "cmd": 255,
+     "cmd_inv": 0
+    },
+    {
+     "key": 16,
+     "cmd": 231,
+     "cmd_inv": 24
+    },
+    {
+     "key": 18,
+     "cmd": 39,
+     "cmd_inv": 216
+    },
+    {
+     "key": 17,
+     "cmd": 223,
+     "cmd_inv": 32
+    },
+    {
+     "key": 19,
+     "cmd": 207,
+     "cmd_inv": 48
+    },
+    {
+     "key": 20,
+     "cmd": 63,
+     "cmd_inv": 192
+    },
+    {
+     "key": 21,
+     "cmd": 127,
+     "cmd_inv": 128
+    },
+    {
+     "key": 23,
+     "cmd": 79,
+     "cmd_inv": 176
+    },
+    {
+     "key": 24,
+     "cmd": 71,
+     "cmd_inv": 184
+    },
+    {
+     "key": 25,
+     "cmd": 103,
+     "cmd_inv": 152
+    },
+    {
+     "key": 26,
+     "cmd": 167,
+     "cmd_inv": 88
+    },
+    {
+     "key": 27,
+     "cmd": 7,
+     "cmd_inv": 248
+    },
+    {
+     "key": 33,
+     "cmd": 47,
+     "cmd_inv": 208
+    },
+    {
+     "key": 34,
+     "cmd": 135,
+     "cmd_inv": 120
+    },
+    {
+     "key": 42,
+     "cmd": 135,
+     "cmd_inv": 120
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "label": "دريم +epg.set",
+   "files": [
+    "دريم +epg.set"
+   ],
+   "button_count": 32,
+   "buttons": [
+    {
+     "key": 48,
+     "cmd": 111,
+     "cmd_inv": 144
+    },
+    {
+     "key": 49,
+     "cmd": 71,
+     "cmd_inv": 184
+    },
+    {
+     "key": 50,
+     "cmd": 7,
+     "cmd_inv": 248
+    },
+    {
+     "key": 51,
+     "cmd": 79,
+     "cmd_inv": 176
+    },
+    {
+     "key": 52,
+     "cmd": 103,
+     "cmd_inv": 152
+    },
+    {
+     "key": 53,
+     "cmd": 39,
+     "cmd_inv": 216
+    },
+    {
+     "key": 54,
+     "cmd": 119,
+     "cmd_inv": 136
+    },
+    {
+     "key": 55,
+     "cmd": 87,
+     "cmd_inv": 168
+    },
+    {
+     "key": 56,
+     "cmd": 23,
+     "cmd_inv": 232
+    },
+    {
+     "key": 57,
+     "cmd": 143,
+     "cmd_inv": 112
+    },
+    {
+     "key": 10,
+     "cmd": 167,
+     "cmd_inv": 88
+    },
+    {
+     "key": 11,
+     "cmd": 63,
+     "cmd_inv": 192
+    },
+    {
+     "key": 12,
+     "cmd": 191,
+     "cmd_inv": 64
+    },
+    {
+     "key": 13,
+     "cmd": 53,
+     "cmd_inv": 202
+    },
+    {
+     "key": 14,
+     "cmd": 31,
+     "cmd_inv": 224
+    },
+    {
+     "key": 15,
+     "cmd": 231,
+     "cmd_inv": 24
+    },
+    {
+     "key": 16,
+     "cmd": 199,
+     "cmd_inv": 56
+    },
+    {
+     "key": 18,
+     "cmd": 215,
+     "cmd_inv": 40
+    },
+    {
+     "key": 17,
+     "cmd": 151,
+     "cmd_inv": 104
+    },
+    {
+     "key": 19,
+     "cmd": 223,
+     "cmd_inv": 32
+    },
+    {
+     "key": 20,
+     "cmd": 37,
+     "cmd_inv": 218
+    },
+    {
+     "key": 21,
+     "cmd": 95,
+     "cmd_inv": 160
+    },
+    {
+     "key": 23,
+     "cmd": 21,
+     "cmd_inv": 234
+    },
+    {
+     "key": 25,
+     "cmd": 45,
+     "cmd_inv": 210
+    },
+    {
+     "key": 26,
+     "cmd": 221,
+     "cmd_inv": 34
+    },
+    {
+     "key": 27,
+     "cmd": 244,
+     "cmd_inv": 11
+    },
+    {
+     "key": 31,
+     "cmd": 239,
+     "cmd_inv": 16
+    },
+    {
+     "key": 32,
+     "cmd": 61,
+     "cmd_inv": 194
+    },
+    {
+     "key": 33,
+     "cmd": 15,
+     "cmd_inv": 240
+    },
+    {
+     "key": 34,
+     "cmd": 13,
+     "cmd_inv": 242
+    },
+    {
+     "key": 35,
+     "cmd": 255,
+     "cmd_inv": 0
+    },
+    {
+     "key": 41,
+     "cmd": 255,
+     "cmd_inv": 0
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "label": "دريم +epg.set",
+   "files": [
+    "دريم +epg.set"
+   ],
+   "button_count": 28,
+   "buttons": [
+    {
+     "key": 48,
+     "cmd": 142,
+     "cmd_inv": 113
+    },
+    {
+     "key": 49,
+     "cmd": 158,
+     "cmd_inv": 97
+    },
+    {
+     "key": 50,
+     "cmd": 14,
+     "cmd_inv": 241
+    },
+    {
+     "key": 51,
+     "cmd": 182,
+     "cmd_inv": 73
+    },
+    {
+     "key": 52,
+     "cmd": 30,
+     "cmd_inv": 225
+    },
+    {
+     "key": 53,
+     "cmd": 54,
+     "cmd_inv": 201
+    },
+    {
+     "key": 54,
+     "cmd": 150,
+     "cmd_inv": 105
+    },
+    {
+     "key": 55,
+     "cmd": 190,
+     "cmd_inv": 65
+    },
+    {
+     "key": 56,
+     "cmd": 22,
+     "cmd_inv": 233
+    },
+    {
+     "key": 57,
+     "cmd": 36,
+     "cmd_inv": 219
+    },
+    {
+     "key": 10,
+     "cmd": 228,
+     "cmd_inv": 27
+    },
+    {
+     "key": 11,
+     "cmd": 132,
+     "cmd_inv": 123
+    },
+    {
+     "key": 12,
+     "cmd": 148,
+     "cmd_inv": 107
+    },
+    {
+     "key": 13,
+     "cmd": 212,
+     "cmd_inv": 43
+    },
+    {
+     "key": 14,
+     "cmd": 164,
+     "cmd_inv": 91
+    },
+    {
+     "key": 15,
+     "cmd": 20,
+     "cmd_inv": 235
+    },
+    {
+     "key": 16,
+     "cmd": 196,
+     "cmd_inv": 59
+    },
+    {
+     "key": 18,
+     "cmd": 46,
+     "cmd_inv": 209
+    },
+    {
+     "key": 17,
+     "cmd": 76,
+     "cmd_inv": 179
+    },
+    {
+     "key": 19,
+     "cmd": 140,
+     "cmd_inv": 115
+    },
+    {
+     "key": 21,
+     "cmd": 38,
+     "cmd_inv": 217
+    },
+    {
+     "key": 25,
+     "cmd": 110,
+     "cmd_inv": 145
+    },
+    {
+     "key": 26,
+     "cmd": 62,
+     "cmd_inv": 193
+    },
+    {
+     "key": 27,
+     "cmd": 244,
+     "cmd_inv": 11
+    },
+    {
+     "key": 31,
+     "cmd": 204,
+     "cmd_inv": 51
+    },
+    {
+     "key": 32,
+     "cmd": 70,
+     "cmd_inv": 185
+    },
+    {
+     "key": 33,
+     "cmd": 68,
+     "cmd_inv": 187
+    },
+    {
+     "key": 34,
+     "cmd": 68,
+     "cmd_inv": 187
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "label": "قيم ريموت صف واحد +LM",
+   "files": [
+    "قيم ريموت صف واحد +LM"
+   ],
+   "button_count": 27,
+   "buttons": [
+    {
+     "key": 48,
+     "cmd": 213,
+     "cmd_inv": 42
+    },
+    {
+     "key": 49,
+     "cmd": 151,
+     "cmd_inv": 104
+    },
+    {
+     "key": 50,
+     "cmd": 87,
+     "cmd_inv": 168
+    },
+    {
+     "key": 51,
+     "cmd": 245,
+     "cmd_inv": 10
+    },
+    {
+     "key": 52,
+     "cmd": 183,
+     "cmd_inv": 72
+    },
+    {
+     "key": 53,
+     "cmd": 119,
+     "cmd_inv": 136
+    },
+    {
+     "key": 54,
+     "cmd": 205,
+     "cmd_inv": 50
+    },
+    {
+     "key": 55,
+     "cmd": 143,
+     "cmd_inv": 112
+    },
+    {
+     "key": 56,
+     "cmd": 79,
+     "cmd_inv": 176
+    },
+    {
+     "key": 57,
+     "cmd": 29,
+     "cmd_inv": 226
+    },
+    {
+     "key": 10,
+     "cmd": 31,
+     "cmd_inv": 224
+    },
+    {
+     "key": 11,
+     "cmd": 167,
+     "cmd_inv": 88
+    },
+    {
+     "key": 12,
+     "cmd": 237,
+     "cmd_inv": 18
+    },
+    {
+     "key": 13,
+     "cmd": 109,
+     "cmd_inv": 146
+    },
+    {
+     "key": 14,
+     "cmd": 159,
+     "cmd_inv": 96
+    },
+    {
+     "key": 15,
+     "cmd": 175,
+     "cmd_inv": 80
+    },
+    {
+     "key": 16,
+     "cmd": 199,
+     "cmd_inv": 56
+    },
+    {
+     "key": 18,
+     "cmd": 23,
+     "cmd_inv": 232
+    },
+    {
+     "key": 19,
+     "cmd": 229,
+     "cmd_inv": 26
+    },
+    {
+     "key": 21,
+     "cmd": 197,
+     "cmd_inv": 58
+    },
+    {
+     "key": 25,
+     "cmd": 247,
+     "cmd_inv": 8
+    },
+    {
+     "key": 26,
+     "cmd": 103,
+     "cmd_inv": 152
+    },
+    {
+     "key": 27,
+     "cmd": 45,
+     "cmd_inv": 210
+    },
+    {
+     "key": 31,
+     "cmd": 13,
+     "cmd_inv": 242
+    },
+    {
+     "key": 32,
+     "cmd": 111,
+     "cmd_inv": 144
+    },
+    {
+     "key": 33,
+     "cmd": 95,
+     "cmd_inv": 160
+    },
+    {
+     "key": 34,
+     "cmd": 95,
+     "cmd_inv": 160
+    }
+   ]
+  }
+ ]
+}
